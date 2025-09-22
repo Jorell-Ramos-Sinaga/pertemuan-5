@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Dropdown Dinamis Produk</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: AliceBlue;
+      text-align: center;
+      padding: 30px;
+    }
+    select {
+      width: 250px;
+      height: 35px;
+      margin: 10px;
+      padding: 5px;
+    }
+  </style>
+</head>
+<body>
+  <h2>Form Pilihan Produk</h2>
+
+  <label for="produk">Pilih Jenis Produk:</label><br>
+  <select id="produk">
+    <option value="">-- Pilih Produk --</option>
+    <option value="hp">Handphone</option>
+    <option value="laptop">Laptop</option>
+    <option value="tv">Televisi</option>
+  </select>
+  <br><br>
+
+  <label for="merk">Pilih Merk:</label><br>
+  <select id="merk">
+    <option value="">-- Pilih Merk --</option>
+  </select>
+
+  <script>
+    const dataMerk = {
+      hp: ["Samsung", "Apple", "Xiaomi", "Oppo"],
+      laptop: ["Asus", "Acer", "Lenovo", "HP", "Dell"],
+      tv: ["LG", "Samsung", "Sony", "Polytron"]
+    };
+
+    const produkSelect = document.getElementById("produk");
+    const merkSelect = document.getElementById("merk");
+
+    produkSelect.addEventListener("change", function() {
+      const selectedProduk = this.value;
+
+      merkSelect.innerHTML = "<option value=''>-- Pilih Merk --</option>";
+
+      if (selectedProduk && dataMerk[selectedProduk]) {
+        dataMerk[selectedProduk].forEach(function(namaMerk) {
+          const option = document.createElement("option");
+          option.value = namaMerk;
+          option.textContent = namaMerk;
+          merkSelect.appendChild(option);
+        });
+      }
+    });
+  </script>
+</body>
+</html>

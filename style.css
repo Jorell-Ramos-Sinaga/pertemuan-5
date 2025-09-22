@@ -1,0 +1,54 @@
+body {
+  background-color: AliceBlue;
+  text-align: center;
+  font-family: Arial, sans-serif;
+}
+
+h2 {
+  color: cornflowerblue;
+  margin: 0;
+}
+
+table {
+  margin: auto;
+}
+
+input, select {
+  width: 300px;
+  height: 30px;
+  margin-bottom: 10px;
+  padding: 5px;
+}
+
+.btn-submit {
+  width: 310px;
+  height: 30px;
+  color: white;
+  background-color: cornflowerblue;
+  outline: none;
+  border: none;
+  cursor: pointer;
+}
+
+.btn-submit:hover {
+  background-color: royalblue;
+}
+
+.suggestions {
+  border: 1px solid #ccc;
+  max-height: 120px;
+  overflow-y: auto;
+  background: white;
+  position: absolute;
+  width: 300px;
+  z-index: 10;
+}
+
+.suggestions div {
+  padding: 8px;
+  cursor: pointer;
+}
+
+.suggestions div:hover {
+  background: #f0f0f0;
+}

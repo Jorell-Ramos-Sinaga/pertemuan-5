@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Form Registrasi Mahasiswa</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h2>Form Registrasi Mahasiswa</h2> <br>
+
+  <form>
+    <table>
+      <tr><td>Nama Mahasiswa:</td></tr>
+      <tr>
+        <td style="position:relative">
+          <input type="text" id="nama" name="nama" autocomplete="off">
+          <div class="suggestions" id="suggestions"></div>
+        </td>
+      </tr>
+
+      <tr><td>NIM:</td></tr>
+      <tr><td><input type="text" name="nim"></td></tr>
+
+      <tr><td>Mata Kuliah:</td></tr>
+      <tr>
+        <td>
+          <select name="matkul">
+            <option value="Algoritma dan Pemrograman">Algoritma dan Pemrograman</option>
+            <option value="Struktur Data">Struktur Data</option>
+            <option value="Basis Data">Basis Data</option>
+            <option value="Jaringan Komputer">Jaringan Komputer</option>
+            <option value="Organisasi Komputer">Organisasi Komputer</option>
+          </select>
+        </td>
+      </tr>
+
+      <tr><td>Dosen:</td></tr>
+      <tr>
+        <td>
+          <select name="dosen">
+            <option value="Dr. Ahmad">Dr. Ahmad</option>
+            <option value="Ibu Sari">Ibu Sari</option>
+            <option value="Bapak Budi">Bapak Budi</option>
+            <option value="Dr. Citra">Dr. Citra</option>
+            <option value="Prof. Eko">Prof. Eko</option>
+          </select>
+        </td>
+      </tr>
+    </table>
+
+    <br>
+    <input type="submit" value="Submit" class="btn-submit">
+  </form>
+
+  <script src="script.js"></script>
+</body>
+</html>
